@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <rect width="1200" height="600" fill="#faf9f5"/>
+  <g stroke="#d1cfc5" stroke-width="1">
+    <line x1="120" y1="100" x2="1120" y2="100"/><line x1="120" y1="200" x2="1120" y2="200"/>
+    <line x1="120" y1="300" x2="1120" y2="300"/><line x1="120" y1="400" x2="1120" y2="400"/>
+  </g>
+  <line x1="120" y1="500" x2="1120" y2="500" stroke="#1f1e1d" stroke-width="2"/>
+  <line x1="120" y1="80" x2="120" y2="500" stroke="#1f1e1d" stroke-width="2"/>
+  <g fill="#3d3d3a">
+    <rect x="170" y="380" width="70" height="120"/><rect x="290" y="300" width="70" height="200"/>
+    <rect x="410" y="220" width="70" height="280"/><rect x="530" y="160" width="70" height="340"/>
+    <rect x="650" y="240" width="70" height="260"/><rect x="770" y="190" width="70" height="310"/>
+    <rect x="890" y="320" width="70" height="180"/><rect x="1010" y="420" width="70" height="80"/>
+  </g>
+  <g font-family="Georgia, serif" font-size="22" fill="#5e5d59" text-anchor="middle">
+    <text x="205" y="535">6h</text><text x="325" y="535">8h</text><text x="445" y="535">10h</text><text x="565" y="535">12h</text>
+    <text x="685" y="535">14h</text><text x="805" y="535">16h</text><text x="925" y="535">18h</text><text x="1045" y="535">20h</text>
+  </g>
+  <text x="120" y="60" font-family="Georgia, serif" font-size="22" fill="#5e5d59">Bench occupancy by hour (fictional demo data)</text>
+</svg>

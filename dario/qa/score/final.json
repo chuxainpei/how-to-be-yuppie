@@ -1,0 +1,2389 @@
+{
+ "home@390": {
+  "score": 94.7,
+  "groups": {
+   "layout": 1.0,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.552
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 9.75,
+    "zh": 9.75,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 370.5,
+    "zh": 370.5,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "intro_top": {
+    "orig": 93.796875,
+    "zh": 93.796875,
+    "s": 1.0
+   },
+   "first_h2_x": {
+    "orig": 19.75,
+    "zh": 19.75,
+    "s": 1.0
+   },
+   "li_x": {
+    "orig": 19.75,
+    "zh": 19.75,
+    "s": 1.0
+   },
+   "intro_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 24,
+    "zh": 24,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "li_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "li_gap": {
+    "orig": 16,
+    "zh": 16,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 5,
+    "zh": 5,
+    "s": 1.0
+   },
+   "li_count": {
+    "orig": 19,
+    "zh": 19,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   }
+  },
+  "at": "2026-12-01 17:58"
+ },
+ "home@1440": {
+  "score": 97.5,
+  "groups": {
+   "layout": 1.0,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.788
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 410,
+    "zh": 410,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 620,
+    "zh": 620,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "intro_top": {
+    "orig": 93.796875,
+    "zh": 93.796875,
+    "s": 1.0
+   },
+   "first_h2_x": {
+    "orig": 430,
+    "zh": 430,
+    "s": 1.0
+   },
+   "li_x": {
+    "orig": 430,
+    "zh": 430,
+    "s": 1.0
+   },
+   "intro_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 24,
+    "zh": 24,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "li_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "li_gap": {
+    "orig": 16,
+    "zh": 16,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 5,
+    "zh": 5,
+    "s": 1.0
+   },
+   "li_count": {
+    "orig": 19,
+    "zh": 19,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   }
+  },
+  "at": "2026-12-01 17:58"
+ },
+ "essay/machines-of-loving-grace@1440": {
+  "score": 94.2,
+  "groups": {
+   "layout": 0.996,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.713,
+   "mid_struct": 0.816
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 410,
+    "zh": 410,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 620,
+    "zh": 620,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 430,
+    "zh": 430,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 580,
+    "zh": 580,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 130.984375,
+    "zh": 130.984375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 391.53125,
+    "zh": 399.046875,
+    "s": 0.946
+   },
+   "toc_present": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "toc_x": {
+    "orig": 0,
+    "zh": 0,
+    "s": 1.0
+   },
+   "toc_w": {
+    "orig": 316.796875,
+    "zh": 316.796875,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 62,
+    "zh": 62,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "toc_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 7,
+    "zh": 7,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 29,
+    "zh": 29,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 7,
+    "zh": 7,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.6761335326357748,
+    "col": 0.9631944444444445,
+    "density": 0.8552557984933665
+   }
+  },
+  "at": "2026-12-01 17:58"
+ },
+ "essay/machines-of-loving-grace@390": {
+  "score": 89.4,
+  "groups": {
+   "layout": 0.993,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.312,
+   "mid_struct": 0.771
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 9.75,
+    "zh": 9.75,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 370.5,
+    "zh": 370.5,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 19.75,
+    "zh": 19.75,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 350.5,
+    "zh": 350.5,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 122.59375,
+    "zh": 122.59375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 386.15625,
+    "zh": 373.15625,
+    "s": 0.904
+   },
+   "toc_present": {
+    "orig": false,
+    "zh": false,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 48,
+    "zh": 48,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 7,
+    "zh": 7,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 29,
+    "zh": 29,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 7,
+    "zh": 7,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.6931372549019608,
+    "col": 0.9871794871794872,
+    "density": 0.6593162287062063
+   }
+  },
+  "at": "2026-12-01 17:58"
+ },
+ "post/we-must-pace-the-frontier-part-2@1440": {
+  "score": 94.3,
+  "groups": {
+   "layout": 0.997,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.708,
+   "mid_struct": 0.824
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 410,
+    "zh": 410,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 620,
+    "zh": 620,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 430,
+    "zh": 430,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 580,
+    "zh": 580,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 130.984375,
+    "zh": 130.984375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 350.15625,
+    "zh": 356.375,
+    "s": 0.95
+   },
+   "toc_present": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "toc_x": {
+    "orig": 0,
+    "zh": 0,
+    "s": 1.0
+   },
+   "toc_w": {
+    "orig": 316.796875,
+    "zh": 316.796875,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 62,
+    "zh": 62,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "toc_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 3,
+    "zh": 3,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 8,
+    "zh": 8,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 3,
+    "zh": 3,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.698919197117859,
+    "col": 0.9861111111111112,
+    "density": 0.828149593207564
+   }
+  },
+  "at": "2026-12-01 18:03"
+ },
+ "essay/the-adolescence-of-technology@1440": {
+  "score": 94.3,
+  "groups": {
+   "layout": 0.996,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.714,
+   "mid_struct": 0.821
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 410,
+    "zh": 410,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 620,
+    "zh": 620,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 430,
+    "zh": 430,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 580,
+    "zh": 580,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 130.984375,
+    "zh": 130.984375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 391.53125,
+    "zh": 399.046875,
+    "s": 0.946
+   },
+   "toc_present": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "toc_x": {
+    "orig": 0,
+    "zh": 0,
+    "s": 1.0
+   },
+   "toc_w": {
+    "orig": 316.796875,
+    "zh": 316.796875,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 62,
+    "zh": 62,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "toc_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 6,
+    "zh": 6,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 46,
+    "zh": 46,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 6,
+    "zh": 6,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.6489955357142857,
+    "col": 0.9729166666666667,
+    "density": 0.8984202026992466
+   }
+  },
+  "at": "2026-12-01 17:58"
+ },
+ "essay/the-adolescence-of-technology@390": {
+  "score": 91.3,
+  "groups": {
+   "layout": 0.984,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.404,
+   "mid_struct": 0.857
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 9.75,
+    "zh": 9.75,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 370.5,
+    "zh": 370.5,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 19.75,
+    "zh": 19.75,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 350.5,
+    "zh": 350.5,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 122.59375,
+    "zh": 122.59375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 438.953125,
+    "zh": 406.15625,
+    "s": 0.787
+   },
+   "toc_present": {
+    "orig": false,
+    "zh": false,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 48,
+    "zh": 48,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 6,
+    "zh": 6,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 46,
+    "zh": 46,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 6,
+    "zh": 6,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.8331550802139037,
+    "col": 0.982051282051282,
+    "density": 0.7649925176546248
+   }
+  },
+  "at": "2026-12-01 17:59"
+ },
+ "post/we-must-pace-the-frontier-part-2@390": {
+  "score": 89.7,
+  "groups": {
+   "layout": 0.988,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.277,
+   "mid_struct": 0.821
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 9.75,
+    "zh": 9.75,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 370.5,
+    "zh": 370.5,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 19.75,
+    "zh": 19.75,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 350.5,
+    "zh": 350.5,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 122.59375,
+    "zh": 122.59375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 363.78125,
+    "zh": 344.5625,
+    "s": 0.849
+   },
+   "toc_present": {
+    "orig": false,
+    "zh": false,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 48,
+    "zh": 48,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 3,
+    "zh": 3,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 8,
+    "zh": 8,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 3,
+    "zh": 3,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.7557251908396947,
+    "col": 0.9794871794871794,
+    "density": 0.7486011347438442
+   }
+  },
+  "at": "2026-12-01 18:03"
+ },
+ "post/on-deepseek-and-export-controls@1440": {
+  "score": 94.2,
+  "groups": {
+   "layout": 0.997,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.725,
+   "mid_struct": 0.802
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 410,
+    "zh": 410,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 620,
+    "zh": 620,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 430,
+    "zh": 430,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 580,
+    "zh": 580,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 130.984375,
+    "zh": 130.984375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 350.15625,
+    "zh": 356.375,
+    "s": 0.95
+   },
+   "toc_present": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "toc_x": {
+    "orig": 0,
+    "zh": 0,
+    "s": 1.0
+   },
+   "toc_w": {
+    "orig": 316.796875,
+    "zh": 316.796875,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 62,
+    "zh": 62,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "toc_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 3,
+    "zh": 3,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 11,
+    "zh": 11,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 3,
+    "zh": 3,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.6675764192139738,
+    "col": 0.9888888888888889,
+    "density": 0.7945973816043421
+   }
+  },
+  "at": "2026-12-01 17:59"
+ },
+ "post/the-urgency-of-interpretability@1440": {
+  "score": 92.2,
+  "groups": {
+   "layout": 0.965,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.677,
+   "mid_struct": 0.781
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 410,
+    "zh": 410,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 620,
+    "zh": 620,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 430,
+    "zh": 430,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 580,
+    "zh": 580,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 130.984375,
+    "zh": 130.984375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 350.15625,
+    "zh": 285.078125,
+    "s": 0.469
+   },
+   "toc_present": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "toc_x": {
+    "orig": 0,
+    "zh": 0,
+    "s": 1.0
+   },
+   "toc_w": {
+    "orig": 316.796875,
+    "zh": 316.796875,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 62,
+    "zh": 62,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "toc_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 4,
+    "zh": 4,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 11,
+    "zh": 11,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 4,
+    "zh": 4,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.6758269720101782,
+    "col": 0.9388888888888889,
+    "density": 0.7633149863794034
+   }
+  },
+  "at": "2026-12-01 17:59"
+ },
+ "post/the-urgency-of-interpretability@390": {
+  "score": 89.9,
+  "groups": {
+   "layout": 0.997,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.365,
+   "mid_struct": 0.757
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 9.75,
+    "zh": 9.75,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 370.5,
+    "zh": 370.5,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 19.75,
+    "zh": 19.75,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 350.5,
+    "zh": 350.5,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 122.59375,
+    "zh": 122.59375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 310.984375,
+    "zh": 315.765625,
+    "s": 0.957
+   },
+   "toc_present": {
+    "orig": false,
+    "zh": false,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 48,
+    "zh": 48,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 4,
+    "zh": 4,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 11,
+    "zh": 11,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 4,
+    "zh": 4,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.6245059288537549,
+    "col": 0.9871794871794872,
+    "density": 0.7035407973710808
+   }
+  },
+  "at": "2026-12-01 17:59"
+ },
+ "post/on-deepseek-and-export-controls@390": {
+  "score": 90.2,
+  "groups": {
+   "layout": 0.971,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.341,
+   "mid_struct": 0.851
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 9.75,
+    "zh": 9.75,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 370.5,
+    "zh": 370.5,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 19.75,
+    "zh": 19.75,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 350.5,
+    "zh": 350.5,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 122.59375,
+    "zh": 122.59375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 363.78125,
+    "zh": 315.765625,
+    "s": 0.623
+   },
+   "toc_present": {
+    "orig": false,
+    "zh": false,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 48,
+    "zh": 48,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 3,
+    "zh": 3,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 11,
+    "zh": 11,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 3,
+    "zh": 3,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.806580259222333,
+    "col": 0.9871794871794872,
+    "density": 0.7747904699124212
+   }
+  },
+  "at": "2026-12-01 17:59"
+ },
+ "post/policy-on-the-ai-exponential@1440": {
+  "score": 93.5,
+  "groups": {
+   "layout": 0.997,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.701,
+   "mid_struct": 0.776
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 410,
+    "zh": 410,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 620,
+    "zh": 620,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 430,
+    "zh": 430,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 580,
+    "zh": 580,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 130.984375,
+    "zh": 130.984375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 350.15625,
+    "zh": 356.375,
+    "s": 0.95
+   },
+   "toc_present": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "toc_x": {
+    "orig": 0,
+    "zh": 0,
+    "s": 1.0
+   },
+   "toc_w": {
+    "orig": 316.796875,
+    "zh": 316.796875,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 62,
+    "zh": 62,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "toc_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 6,
+    "zh": 6,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 7,
+    "zh": 7,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 6,
+    "zh": 6,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.5970731707317073,
+    "col": 0.9798611111111111,
+    "density": 0.8120948439214122
+   }
+  },
+  "at": "2026-12-01 17:59"
+ },
+ "post/we-must-pace-the-frontier@390": {
+  "score": 90.4,
+  "groups": {
+   "layout": 0.997,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.385,
+   "mid_struct": 0.779
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 9.75,
+    "zh": 9.75,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 370.5,
+    "zh": 370.5,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 19.75,
+    "zh": 19.75,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 350.5,
+    "zh": 350.5,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 122.59375,
+    "zh": 122.59375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 310.984375,
+    "zh": 315.765625,
+    "s": 0.957
+   },
+   "toc_present": {
+    "orig": false,
+    "zh": false,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 48,
+    "zh": 48,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 5,
+    "zh": 5,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 5,
+    "zh": 5,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.6660137120470128,
+    "col": 0.982051282051282,
+    "density": 0.7254306211804391
+   }
+  },
+  "at": "2026-12-01 17:59"
+ },
+ "post/we-must-pace-the-frontier@1440": {
+  "score": 92.8,
+  "groups": {
+   "layout": 0.965,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.682,
+   "mid_struct": 0.813
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 410,
+    "zh": 410,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 620,
+    "zh": 620,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 430,
+    "zh": 430,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 580,
+    "zh": 580,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 130.984375,
+    "zh": 130.984375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 350.15625,
+    "zh": 285.078125,
+    "s": 0.469
+   },
+   "toc_present": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "toc_x": {
+    "orig": 0,
+    "zh": 0,
+    "s": 1.0
+   },
+   "toc_w": {
+    "orig": 316.796875,
+    "zh": 316.796875,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 62,
+    "zh": 62,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "toc_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 5,
+    "zh": 5,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 5,
+    "zh": 5,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.6333155934007451,
+    "col": 0.9930555555555556,
+    "density": 0.8719146282308917
+   }
+  },
+  "at": "2026-12-01 17:59"
+ },
+ "post/policy-on-the-ai-exponential@390": {
+  "score": 90.9,
+  "groups": {
+   "layout": 0.997,
+   "type": 1.0,
+   "struct": 1.0,
+   "color": 1.0,
+   "ssim_fold": 0.367,
+   "mid_struct": 0.824
+  },
+  "metrics": {
+   "container_x": {
+    "orig": 9.75,
+    "zh": 9.75,
+    "s": 1.0
+   },
+   "container_w": {
+    "orig": 370.5,
+    "zh": 370.5,
+    "s": 1.0
+   },
+   "text_x": {
+    "orig": 19.75,
+    "zh": 19.75,
+    "s": 1.0
+   },
+   "text_w": {
+    "orig": 350.5,
+    "zh": 350.5,
+    "s": 1.0
+   },
+   "header_h": {
+    "orig": 53.796875,
+    "zh": 53.796875,
+    "s": 1.0
+   },
+   "h1_top": {
+    "orig": 122.59375,
+    "zh": 122.59375,
+    "s": 1.0
+   },
+   "body_top": {
+    "orig": 310.984375,
+    "zh": 315.765625,
+    "s": 0.957
+   },
+   "toc_present": {
+    "orig": false,
+    "zh": false,
+    "s": 1.0
+   },
+   "h1_fs": {
+    "orig": 48,
+    "zh": 48,
+    "s": 1.0
+   },
+   "h1_fw": {
+    "orig": 700,
+    "zh": 700,
+    "s": 1.0
+   },
+   "h2_fs": {
+    "orig": 32,
+    "zh": 32,
+    "s": 1.0
+   },
+   "h2_fw": {
+    "orig": 600,
+    "zh": 600,
+    "s": 1.0
+   },
+   "p_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "lh_ratio": {
+    "orig": 1.6,
+    "zh": 1.6,
+    "s": 1.0
+   },
+   "para_gap_em": {
+    "orig": 1,
+    "zh": 1,
+    "s": 1.0
+   },
+   "date_fs": {
+    "orig": 18,
+    "zh": 18,
+    "s": 1.0
+   },
+   "fn_fs": {
+    "orig": 20,
+    "zh": 20,
+    "s": 1.0
+   },
+   "h2_count": {
+    "orig": 6,
+    "zh": 6,
+    "s": 1.0
+   },
+   "fn_count": {
+    "orig": 7,
+    "zh": 7,
+    "s": 1.0
+   },
+   "toc_count": {
+    "orig": 6,
+    "zh": 6,
+    "s": 1.0
+   },
+   "fn_heading": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "backtotop": {
+    "orig": true,
+    "zh": true,
+    "s": 1.0
+   },
+   "bg": {
+    "orig": "rgb(240, 238, 230)",
+    "zh": "rgb(240, 238, 230)",
+    "s": 1.0
+   },
+   "fg": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "link": {
+    "orig": "rgb(31, 30, 29)",
+    "zh": "rgb(31, 30, 29)",
+    "s": 1.0
+   },
+   "secondary": {
+    "orig": "rgb(94, 93, 89)",
+    "zh": "rgb(94, 93, 89)",
+    "s": 1.0
+   },
+   "mid_parts": {
+    "iou": 0.7397397397397397,
+    "col": 0.9794871794871794,
+    "density": 0.7811597475605842
+   }
+  },
+  "at": "2026-12-01 17:59"
+ }
+}

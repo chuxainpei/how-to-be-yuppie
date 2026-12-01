@@ -1,0 +1,2 @@
+Newsreader (c) 2020 The Newsreader Project Authors; Noto Serif SC (c) 2017-2024 Adobe.
+Both licensed under the SIL Open Font License 1.1: https://openfontlicense.org

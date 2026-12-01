@@ -1,0 +1,4 @@
+https://pkusi.com/ 200
+https://pkusi.com/gift/ 200
+https://pkusi.com/human/ 200
+https://pkusi.com/darioamodei/ 404

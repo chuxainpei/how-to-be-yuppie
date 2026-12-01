@@ -1,0 +1,28 @@
+PASS 200 /darioamodei/
+PASS 200 /darioamodei/essay/machines-of-loving-grace/
+PASS 200 /darioamodei/essay/the-adolescence-of-technology/
+PASS 200 /darioamodei/post/on-deepseek-and-export-controls/
+PASS 200 /darioamodei/post/policy-on-the-ai-exponential/
+PASS 200 /darioamodei/post/the-urgency-of-interpretability/
+PASS 200 /darioamodei/post/we-must-pace-the-frontier-part-2/
+PASS 200 /darioamodei/post/we-must-pace-the-frontier/
+PASS 200 /darioamodei/privacy-policy/
+PASS 200 /darioamodei/subscribe/
+PASS 200 /darioamodei/sitemap.xml
+PASS 200 /darioamodei/robots.txt
+PASS 200 /darioamodei/routes.json
+PASS 404 /darioamodei/_preview/ (expect 404)
+PASS 404 /darioamodei/_preview/test-essay/ (expect 404)
+PASS banned-word scan of 13 live files: 0 hit(s)
+PASS machines-of-loving-grace.zh.md: 0/12 distinctive body sentences live (e.g. “风险是横亘在我们与一个我认为”)
+PASS the-adolescence-of-technology.zh.md: 0/12 distinctive body sentences live (e.g. “她探测到了来自外星文明的第一”)
+PASS on-deepseek-and-export-controls.zh.md: 0/11 distinctive body sentences live (e.g. “在某些方面已经能够以更低的成”)
+PASS policy-on-the-ai-exponential.zh.md: 0/12 distinctive body sentences live (e.g. “他光是跟另一棵树打个招呼就要”)
+PASS the-urgency-of-interpretability.zh.md: 0/12 distinctive body sentences live (e.g. “我见证了它从一个微小的学术领”)
+PASS we-must-pace-the-frontier-part-2.zh.md: 0/12 distinctive body sentences live (e.g. “希望为包括曾影响我和家人在内”)
+PASS we-must-pace-the-frontier.zh.md: 0/12 distinctive body sentences live (e.g. “可以成为一长串提升并升华了人”)
+PASS 200 / contains id="r-yuppie": True
+PASS 200 /gift/
+PASS 200 /human/
+PASS 200 /yuppie/
+ALL LIVE CHECKS PASSED

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /darioamodei/
+Sitemap: https://pkusi.com/darioamodei/sitemap.xml

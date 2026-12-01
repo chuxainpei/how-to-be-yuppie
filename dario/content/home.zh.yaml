@@ -1,0 +1,82 @@
+# Homepage content (zh-CN). Source: https://darioamodei.com/ (fetched 2026-12-02).
+# Item titles: `zh` is shown as the link text, `en` (the original title) in smaller text after it.
+# Internal items use `page: <type>/<slug>` and take their titles from content/<type>/<slug>.zh.md.
+meta:
+  title: Dario Amodei
+  description: Dario Amodei 是 Anthropic 的首席执行官。Anthropic 是一家公益公司，致力于构建可引导、可解释且安全的 AI 系统。
+intro_html: >-
+  Dario Amodei 是 <a href="https://www.anthropic.com/" target="_blank" rel="noopener noreferrer">Anthropic</a>
+  的首席执行官。Anthropic 是一家公益公司，致力于构建可引导、可解释且安全的 AI 系统
+biography_html:
+  - 此前，Dario 曾任 OpenAI 研究副总裁，主导了 GPT-2、GPT-3 等大语言模型的研发。他也是基于人类反馈的强化学习（RLHF）的共同发明者之一。加入 OpenAI 之前，他在 Google Brain 担任高级研究科学家。
+  - Dario 以赫兹学者（Hertz Fellow）的身份在普林斯顿大学获得生物物理学博士学位，之后在斯坦福大学医学院从事博士后研究。
+sections:
+  - heading: 随笔
+    heading_en: Essays
+    items:
+      - page: essay/the-adolescence-of-technology
+      - page: essay/machines-of-loving-grace
+  - heading: 短文
+    heading_en: Short posts
+    items:
+      - page: post/we-must-pace-the-frontier-part-2
+      - page: post/we-must-pace-the-frontier
+      - page: post/policy-on-the-ai-exponential
+      - page: post/the-urgency-of-interpretability
+      - page: post/on-deepseek-and-export-controls
+  - heading: 研究
+    heading_en: Research
+    items:
+      - zh: 谷歌学术
+        en: Google Scholar
+        href: https://scholar.google.com/citations?user=6-e-ZBEAAAAJ&hl=en
+  - heading: 评论文章
+    heading_en: Op-eds
+    items:
+      - zh: AI 需要基本的透明度规则
+        en: AI Needs Basic Transparency Rules
+        href: https://www.nytimes.com/2025/06/05/opinion/anthropic-ceo-regulate-transparency.html
+        note: 《纽约时报》，2025
+      - zh: 特朗普可以保住美国的 AI 优势
+        en: Trump Can Keep America’s AI Advantage
+        href: https://www.wsj.com/opinion/trump-can-keep-americas-ai-advantage-china-chips-data-eccdce91
+        note: 《华尔街日报》，2025
+  - heading: 访谈
+    heading_en: Interviews
+    items:
+      - zh: 做客 John Collison 的《A Cheeky Pint》
+        en: '"A Cheeky Pint" with John Collison'
+        href: https://www.youtube.com/watch?v=GcqQ1ebBqkc
+        note: '2025'
+      - zh: 对话 Alex Kantrowitz
+        en: In conversation with Alex Kantrowitz
+        href: https://www.youtube.com/watch?v=mYDSSRS-B5U
+        note: '2025'
+      - zh: 对话 Zanny Minton Beddoes
+        en: In conversation with Zanny Minton Beddoes
+        href: https://www.youtube.com/watch?v=uvMolVW_2v0
+        note: '2025'
+      - zh: Lex Fridman 播客
+        en: Lex Fridman Podcast
+        href: https://www.youtube.com/watch?v=ugvHCXCOmm4
+        note: '2024'
+      - zh: Noah Smith 的 Econ 102 节目
+        en: Econ 102 with Noah Smith
+        href: https://www.youtube.com/watch?v=7xij6SoCClI
+        note: '2024'
+      - zh: In Good Company 播客
+        en: In Good Company Podcast
+        href: https://www.youtube.com/watch?v=xm6jNMSFT7g
+        note: '2024'
+      - zh: 《时代》周刊专访
+        en: TIME interview
+        href: https://time.com/6990386/anthropic-dario-amodei-interview/
+        note: '2024'
+      - zh: Ezra Klein 节目
+        en: The Ezra Klein Show
+        href: https://www.nytimes.com/2024/04/12/opinion/ezra-klein-podcast-dario-amodei.html
+        note: '2024'
+      - zh: Dwarkesh 播客
+        en: Dwarkesh Podcast
+        href: https://www.youtube.com/watch?v=Nlkk3glap_U
+        note: '2023'
