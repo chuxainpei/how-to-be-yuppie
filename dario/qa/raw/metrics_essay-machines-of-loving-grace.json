@@ -1,0 +1,210 @@
+{
+ "essay-machines-of-loving-grace@1440:orig": {
+  "container": {
+   "x": 410,
+   "w": 620
+  },
+  "title": {
+   "top": 131,
+   "fs": "62px",
+   "lh": "68.2px",
+   "fw": "700"
+  },
+  "body": {
+   "fs": "20px",
+   "lh": "32px",
+   "bg": "rgb(240, 238, 230)",
+   "color": "rgb(31, 30, 29)"
+  },
+  "header": 54,
+  "fonts": [
+   "newsreaderText 400",
+   "newsreaderText 500",
+   "newsreaderText 600",
+   "newsreaderText 700"
+  ]
+ },
+ "essay-machines-of-loving-grace@1440:zh": {
+  "container": {
+   "x": 410,
+   "w": 620
+  },
+  "title": {
+   "top": 131,
+   "fs": "62px",
+   "lh": "80.6px",
+   "fw": "700"
+  },
+  "body": {
+   "fs": "20px",
+   "lh": "36px",
+   "bg": "rgb(240, 238, 230)",
+   "color": "rgb(31, 30, 29)"
+  },
+  "header": 54,
+  "fonts": [
+   "newsreaderText 400",
+   "newsreaderText 600",
+   "newsreaderText 700",
+   "DA Serif SC 400 500",
+   "DA Serif SC 600",
+   "DA Serif SC 700"
+  ]
+ },
+ "essay-machines-of-loving-grace@390:orig": {
+  "container": {
+   "x": 10,
+   "w": 371
+  },
+  "title": {
+   "top": 123,
+   "fs": "48px",
+   "lh": "52.8px",
+   "fw": "700"
+  },
+  "body": {
+   "fs": "20px",
+   "lh": "32px",
+   "bg": "rgb(240, 238, 230)",
+   "color": "rgb(31, 30, 29)"
+  },
+  "header": 54,
+  "fonts": [
+   "newsreaderText 400",
+   "newsreaderText 500",
+   "newsreaderText 600",
+   "newsreaderText 700"
+  ]
+ },
+ "essay-machines-of-loving-grace@390:zh": {
+  "container": {
+   "x": 10,
+   "w": 371
+  },
+  "title": {
+   "top": 123,
+   "fs": "48px",
+   "lh": "62.4px",
+   "fw": "700"
+  },
+  "body": {
+   "fs": "20px",
+   "lh": "36px",
+   "bg": "rgb(240, 238, 230)",
+   "color": "rgb(31, 30, 29)"
+  },
+  "header": 54,
+  "fonts": [
+   "newsreaderText 400",
+   "newsreaderText 600",
+   "newsreaderText 700",
+   "DA Serif SC 400 500",
+   "DA Serif SC 600",
+   "DA Serif SC 700"
+  ]
+ },
+ "post-we-must-pace-the-frontier-part-2@1440:orig": {
+  "container": {
+   "x": 410,
+   "w": 620
+  },
+  "title": {
+   "top": 131,
+   "fs": "62px",
+   "lh": "68.2px",
+   "fw": "700"
+  },
+  "body": {
+   "fs": "20px",
+   "lh": "32px",
+   "bg": "rgb(240, 238, 230)",
+   "color": "rgb(31, 30, 29)"
+  },
+  "header": 54,
+  "fonts": [
+   "newsreaderText 400",
+   "newsreaderText 500",
+   "newsreaderText 600",
+   "newsreaderText 700"
+  ]
+ },
+ "post-we-must-pace-the-frontier-part-2@1440:zh": {
+  "container": {
+   "x": 410,
+   "w": 620
+  },
+  "title": {
+   "top": 131,
+   "fs": "62px",
+   "lh": "80.6px",
+   "fw": "700"
+  },
+  "body": {
+   "fs": "20px",
+   "lh": "36px",
+   "bg": "rgb(240, 238, 230)",
+   "color": "rgb(31, 30, 29)"
+  },
+  "header": 54,
+  "fonts": [
+   "newsreaderText 400",
+   "newsreaderText 600",
+   "newsreaderText 700",
+   "DA Serif SC 400 500",
+   "DA Serif SC 600",
+   "DA Serif SC 700"
+  ]
+ },
+ "post-we-must-pace-the-frontier-part-2@390:orig": {
+  "container": {
+   "x": 10,
+   "w": 371
+  },
+  "title": {
+   "top": 123,
+   "fs": "48px",
+   "lh": "52.8px",
+   "fw": "700"
+  },
+  "body": {
+   "fs": "20px",
+   "lh": "32px",
+   "bg": "rgb(240, 238, 230)",
+   "color": "rgb(31, 30, 29)"
+  },
+  "header": 54,
+  "fonts": [
+   "newsreaderText 400",
+   "newsreaderText 500",
+   "newsreaderText 600",
+   "newsreaderText 700"
+  ]
+ },
+ "post-we-must-pace-the-frontier-part-2@390:zh": {
+  "container": {
+   "x": 10,
+   "w": 371
+  },
+  "title": {
+   "top": 123,
+   "fs": "48px",
+   "lh": "62.4px",
+   "fw": "700"
+  },
+  "body": {
+   "fs": "20px",
+   "lh": "36px",
+   "bg": "rgb(240, 238, 230)",
+   "color": "rgb(31, 30, 29)"
+  },
+  "header": 54,
+  "fonts": [
+   "newsreaderText 400",
+   "newsreaderText 600",
+   "newsreaderText 700",
+   "DA Serif SC 400 500",
+   "DA Serif SC 600",
+   "DA Serif SC 700"
+  ]
+ }
+}
